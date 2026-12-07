@@ -1,0 +1,76 @@
+# ---------- Python: кэш и байткод ----------
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# ---------- Виртуальные окружения ----------
+.venv/
+venv/
+env/
+ENV/
+
+# ---------- Тесты и линтеры ----------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+**/.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# ---------- Секреты и локальная конфигурация ----------
+# ВАЖНО: .env внутри api/ запекается в образ и перебивает environment из compose
+api/.env
+.env
+.env.*
+!.env.example
+
+# ---------- Git и IDE ----------
+.git/
+.gitignore
+.gitattributes
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+
+# ---------- Данные и артефакты работы ----------
+# db/ и output/ монтируются через volume, не место им в образе
+db/
+output/
+
+# ---------- Сборка фронта (если исходники фронта есть в репо) ----------
+# Если фронт собирается в multi-stage — эти каталоги не нужны в финальном образе,
+# но нужны на stage сборки. Оставьте закомментированным, если собираете отдельно.
+# frontend/node_modules/
+# frontend/dist/
+# node_modules/
+
+# ---------- Docker / compose ----------
+Dockerfile
+.dockerignore
+compose.yml
+docker-compose.yml
+compose.yaml
+docker-compose.yaml
+
+# ---------- Документация и прочее ----------
+README.md
+*.md
+!requirements.txt
+justfile
+Makefile
+LICENSE
+
+# ---------- Разное ----------
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+.cache/

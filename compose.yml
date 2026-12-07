@@ -1,0 +1,17 @@
+services:
+  gramoseca:
+    image: localhost/gramoseca:v2
+    build: .
+    container_name: gramoseca
+    ports:
+      - "8000:8000"
+    volumes:
+      - gramoseca-db:/app/db
+      - gramoseca-output:/app/output
+    environment:
+      - DB_PATH=/app/db/db.json
+    restart: unless-stopped
+
+volumes:
+  gramoseca-db:
+  gramoseca-output:
