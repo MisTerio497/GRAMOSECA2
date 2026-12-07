@@ -1,0 +1,20 @@
+[project]
+name = "gramoseca"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "bs4>=0.0.2",
+    "fastapi[standard]>=0.162.0",
+    "feedparser>=6.0.14",
+    "httpx>=0.28.1",
+    "openai>=3.42.1",
+    "pydantic>=2.13.5",
+    "python-dotenv>=1.2.4",
+    "trafilatura>=2.3.1",
+]
+
+[dependency-groups]
+dev = [
+    "deptry>=0.25.1",
+    "ruff>=0.17.3",
+]
